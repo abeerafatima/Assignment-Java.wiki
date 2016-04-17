@@ -1,9 +1,13 @@
 package array;
 
 public class StackImplement {
+
 	private static final int length = 5;
+
 	static int [] arr = new int[length];
+
 	static int top= -1;
+
 	public static void push (int pushElement)
 	{
 		if (top < length-1)
